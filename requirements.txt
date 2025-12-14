@@ -1,0 +1,16 @@
+# Temel gereksinimler
+speechrecognition>=3.10.0
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pygame>=2.5.0
+
+# Cartesia TTS (güncel versiyon)
+cartesia>=0.1.0
+
+# Ses işleme
+gtts>=2.3.0
+pyaudio>=0.2.11
+
+# Async işlemler
+asyncio>=3.4.3

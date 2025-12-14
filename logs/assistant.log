@@ -1,0 +1,21 @@
+2025-12-14 16:25:52,183 - __main__ - INFO - Akýllý Ev Sesli Asistaný baþlatýlýyor...
+2025-12-14 16:25:53,939 - httpx - INFO - HTTP Request: GET https://api.cartesia.ai/voices/ "HTTP/1.1 200 OK"
+2025-12-14 16:25:54,489 - httpx - INFO - HTTP Request: GET https://api.cartesia.ai/voices/?starting_after=ec1e269e-9ca0-402f-8a18-58e0e022355a "HTTP/1.1 200 OK"
+2025-12-14 16:25:55,127 - httpx - INFO - HTTP Request: GET https://api.cartesia.ai/voices/?starting_after=5c5ad5e7-1020-476b-8b91-fdcbe9cc313c "HTTP/1.1 200 OK"
+2025-12-14 16:25:55,133 - __main__ - INFO - Türkçe ses bulundu: Kira - Trusted Confidant
+2025-12-14 16:25:55,422 - __main__ - INFO - CartesiaTTS baþlatýldý: voice=57dcab65-68ac-45a6-8480-6c4c52ec1cd1
+2025-12-14 16:25:57,325 - __main__ - INFO - Asistan hazýr! Sensör izleme aktif.
+2025-12-14 16:25:57,326 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:15,302 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:29,847 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:37,217 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:47,198 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:51,862 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:26:56,031 - __main__ - ERROR - Chunk speak error: 'TtsClientWithWebsocket' object has no attribute 'sync'
+2025-12-14 16:37:18,532 - __main__ - INFO - Akýllý Ev Sesli Asistaný baþlatýlýyor...
+2025-12-14 16:37:19,329 - __main__ - INFO - CartesiaTTS baþlatýldý
+2025-12-14 16:37:20,389 - httpx - INFO - HTTP Request: GET https://api.cartesia.ai/voices/ "HTTP/1.1 200 OK"
+2025-12-14 16:37:20,397 - __main__ - WARNING - Voice search error: 'tuple' object has no attribute 'name'
+2025-12-14 16:37:20,397 - __main__ - ERROR - Speech generation error: 'AsyncTtsClientWithWebsocket' object has no attribute 'stream'
+2025-12-14 16:37:20,397 - __main__ - ERROR - Speak error: 'AsyncTtsClientWithWebsocket' object has no attribute 'stream'
+2025-12-14 16:37:21,767 - __main__ - INFO - Asistan hazýr! Sensör izleme aktif.
